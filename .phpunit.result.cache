@@ -1,0 +1,1 @@
+{"version":1,"defects":{"Tests\\Feature\\ExampleTest::test_example":4,"Tests\\Feature\\ProductTest::test_homepage_returns_successful_response":4},"times":{"Tests\\Unit\\ExampleTest::test_example":0.006,"Tests\\Feature\\ExampleTest::test_example":0.251,"Tests\\Feature\\ProductTest::test_homepage_returns_successful_response":0.015}}

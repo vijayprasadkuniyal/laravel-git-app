@@ -12,10 +12,13 @@ class ExampleTest extends TestCase
      *
      * @return void
      */
-    public function test_example()
-    {
-        $response = $this->get('/');
+   public function test_homepage_contains_welcome_text(): void
+{
+    $response = $this->get('/');
 
-        $response->assertStatus(200);
-    }
+    $response->assertStatus(200);
+
+    $response->assertSee('Welcome');
+}
+
 }
